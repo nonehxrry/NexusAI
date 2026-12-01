@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/nonehxrry/NexusAI/actions/workflows/ci.yml/badge.svg)](https://github.com/nonehxrry/NexusAI/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Live demo](https://img.shields.io/badge/demo-live-brightgreen)](https://nexusai-web.vercel.app)
+[![Live demo](https://img.shields.io/badge/demo-live-brightgreen)](https://saas-genai-starter-web.vercel.app/)
 
 **A production-grade, open-source starter for multi-tenant GenAI SaaS** — the
 parts demo-grade starters ignore: multi-tenancy enforced at the data layer,
@@ -14,7 +14,7 @@ Built with **Next.js 15 · FastAPI · PostgreSQL + pgvector · Terraform**.
 
 ## ✨ Try it now
 
-**[nexusai-web.vercel.app](https://nexusai-web.vercel.app)**
+**[https://saas-genai-starter-web.vercel.app/](https://saas-genai-starter-web.vercel.app/)**
 — sign up, paste your own API key (Anthropic, OpenAI, Gemini, Mistral, xAI,
 DeepSeek, Groq or OpenRouter) in *Settings → AI Provider*, upload a PDF and
 chat with it. Streamed answers, page-level citations, live cost tracking.

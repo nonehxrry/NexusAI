@@ -1,0 +1,8 @@
+{
+  "$comment": "Bootstrap manifest \u00e2\u20ac\u201d the identity strings scripts/bootstrap.py rewrites across the repo. See BOOTSTRAP.md. Keep values in sync with the codebase: the script maps FROM these values TO the ones you provide.",
+  "productName": "NexusAI",
+  "slug": "nexusai",
+  "tagline": "Your Knowledge. Amplified by AI.",
+  "description": "Enterprise Agentic AI and Knowledge Management Platform with advanced RAG, multi-LLM integration, multi-tenancy and intelligent document retrieval.",
+  "githubRepo": "nonehxrry/NexusAI"
+}
